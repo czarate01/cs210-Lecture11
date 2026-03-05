@@ -1,4 +1,4 @@
-	.intel_syntax
+	.intel_syntax noprefix
 	.section .rodata
 str:
 	.string "Hello World!\n"
